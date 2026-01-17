@@ -1,0 +1,38 @@
+name: "Task"
+description: "Concrete implementation work."
+title: "[TASK] <short task title>"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tasks should be small and independently verifiable.
+        Set Platform, Priority, and Status using Project fields.
+
+  - type: textarea
+    id: task
+    attributes:
+      label: Task Description
+      placeholder: "Implement expandable replies component."
+    validations:
+      required: true
+
+  - type: textarea
+    id: checklist
+    attributes:
+      label: Checklist
+      placeholder: |
+        - [ ] Step 1
+        - [ ] Step 2
+    validations:
+      required: false
+
+  - type: textarea
+    id: done
+    attributes:
+      label: Definition of Done
+      placeholder: |
+        - Code merged
+        - Tests updated
+        - Reviewed
+    validations:
+      required: false

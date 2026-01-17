@@ -1,0 +1,49 @@
+name: "Story"
+description: "User- or system-facing behaviour with acceptance criteria."
+title: "[STORY] <short story title>"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Stories describe behaviour. Implementation details belong in Tasks.
+        Set Platform, Priority, and Status using Project fields.
+
+  - type: textarea
+    id: story
+    attributes:
+      label: User / System Story
+      placeholder: "As a <user/system>, I want <capability>, so that <benefit>."
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context / Notes
+      placeholder: |
+        - Relevant UX, API, or business rules
+    validations:
+      required: false
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria (Given / When / Then)
+      placeholder: |
+        - Given ...
+          When ...
+          Then ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: nonfunctional
+    attributes:
+      label: Non-Functional Requirements (if any)
+      placeholder: |
+        - Performance
+        - Security
+        - Privacy
+        - Accessibility
+    validations:
+      required: false

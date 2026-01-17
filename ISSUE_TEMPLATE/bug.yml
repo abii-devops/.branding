@@ -1,0 +1,48 @@
+name: "Bug"
+description: "Defect or regression."
+title: "[BUG] <short bug title>"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include PII in screenshots or logs.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      placeholder: "Replies do not load after app resume."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Result
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Result
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "App / API / OS / Browser"
+    validations:
+      required: false

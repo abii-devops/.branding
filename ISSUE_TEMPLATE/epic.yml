@@ -1,0 +1,65 @@
+name: "Epic"
+description: "High-level outcome that delivers business value."
+title: "[EPIC] <short epic title>"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ![Epic icon](https://raw.githubusercontent.com/abii-devops/.github/main/.github/ISSUE_TEMPLATE/assets/epic.png)
+        Use Epics for outcomes, not solutions.
+        Set Platform, Priority, and Status using Project fields.
+
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What outcome are we trying to achieve?
+      placeholder: "Enable fast and accurate handling of customer communications."
+    validations:
+      required: true
+
+  - type: textarea
+    id: business_value
+    attributes:
+      label: Business Value
+      placeholder: "Reduces missed bookings and improves response time."
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: In Scope
+      placeholder: |
+        - What is included
+        - Functional and behavioural boundaries
+    validations:
+      required: true
+
+  - type: textarea
+    id: out_scope
+    attributes:
+      label: Out of Scope
+      placeholder: |
+        - Explicit exclusions
+    validations:
+      required: false
+
+  - type: textarea
+    id: success
+    attributes:
+      label: Success Criteria
+      placeholder: |
+        - Observable, measurable signals
+    validations:
+      required: true
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies / Risks
+      placeholder: |
+        - Cross-team dependencies
+        - Technical or operational risks
+    validations:
+      required: false
